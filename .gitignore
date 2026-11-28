@@ -1,0 +1,20 @@
+# Configuration propre à l’hébergement et secrets locaux
+.openai/
+.env
+.env.*
+!.env.example
+
+# Fichiers temporaires et dépendances locales
+node_modules/
+.cache/
+*.log
+*.zip
+*.tar
+*.tar.gz
+
+# Éditeurs et système
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
